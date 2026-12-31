@@ -1,0 +1,16 @@
+# Main Python dependencies used in the Colab notebooks.
+# Versions are not pinned; this is not an exact environment lockfile.
+datasets
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+joblib
+torch
+sentence-transformers
+transformers
+accelerate
+safetensors
+google-genai
+streamlit
